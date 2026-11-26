@@ -1,7 +1,9 @@
 # EXP 9: IMPLEMENTATION-OF-EROSION-AND-DILATION
 
 **NAME : UDHAYA S**
+
 **REG NO : 212225230287**
+
 **DATE : 26-11-2027**
 
 # Implementation of Erosion and Dilation Using OpenCV
